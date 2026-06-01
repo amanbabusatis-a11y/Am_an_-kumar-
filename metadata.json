@@ -1,0 +1,6 @@
+{
+  "name": "AI Photo Gallery",
+  "description": "An immersive, stunning, dark-themed full-stack image gallery with manual and smart Gemini AI tagging, detailed structural specifications inspector, and interactive image Q&A chats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
